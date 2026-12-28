@@ -12,13 +12,13 @@ A responsive, static portfolio website designed for GitHub Pages.
 
 1. Create a GitHub repository named **`yourusername.github.io`** (replace `yourusername` with your GitHub username).
 2. Unzip this project.
-3. Upload `index.html`, the `assets` folder, and this `README.md` to the root of the repository.
+3. Upload `docs/index.html`, the `docs/assets` folder, and this `README.md` to the repository.
 4. In the repository, open **Settings → Pages**.
 5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select the `main` branch and `/ (root)` folder, then click **Save**.
+6. Select the `main` branch and `/docs` folder, then click **Save**.
 7. Wait for GitHub Pages to publish the site. Your address will be `https://yourusername.github.io/`.
 
-Alternatively, use any repository name and select the `main` branch and root folder in Pages settings. The site will then be available at `https://yourusername.github.io/repository-name/`.
+Alternatively, use any repository name and select the `main` branch and `/docs` folder in Pages settings. The site will then be available at `https://yourusername.github.io/repository-name/`.
 
 ## Personalize before publishing
 
