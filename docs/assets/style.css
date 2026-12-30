@@ -1774,8 +1774,6 @@ a {
   }
 }
 
-
-
 /* Light / dark theme support */
 html[data-theme="dark"] {
   color-scheme: dark;
@@ -1880,7 +1878,10 @@ html[data-theme="dark"] .footer {
   color: var(--ink);
   font: 600 12px var(--sans);
   cursor: pointer;
-  transition: background 0.2s, border-color 0.2s, color 0.2s;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    color 0.2s;
 }
 .theme-toggle:hover {
   background: rgba(113, 158, 60, 0.09);
