@@ -1789,7 +1789,7 @@ html[data-theme="dark"] {
 }
 html[data-theme="dark"] body {
   background: var(--paper);
-  color: var(--ink);
+  color: var(--line);
 }
 html[data-theme="dark"] .site-header {
   background: rgba(11, 18, 32, 0.94);
